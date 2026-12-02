@@ -16,6 +16,7 @@ app.use(express.json());
 //Routes 
 app.use('/api/auth',require("./Routes/AuthRoute"));
 app.use('/api/employees', require("./Routes/EmployeeRoute"));
+app.use('/api/posts', require("./Routes/PostRoute"));
 
 
 
