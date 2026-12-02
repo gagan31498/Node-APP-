@@ -1,11 +1,14 @@
 const express = require('express');
-const connectDB = require('./DataBase/DB')
+const ConnectDB = require('./DataBase/MongoDB')
 const cors = require('cors');
-const PORT = process.env.PORT ;
+const dns = require("node:dns");
+
+dns.setServers(["8.8.8.8", "8.8.4.4"]);
+
 const dotenv = require('dotenv');
 dotenv.config();
-
-connectDB();
+const PORT = process.env.PORT || 5000;
+ConnectDB();
 const app = express();
 
 app.use(cors());
